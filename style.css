@@ -1,0 +1,164 @@
+/* 
+    Removes default browser spacing
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*
+    Page styling
+*/
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg,
+            #667eea,
+            #764ba2);
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+/*
+    Main quiz box
+*/
+
+.quiz-container {
+
+    background: white;
+
+    width: 90%;
+
+    max-width: 500px;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.2);
+
+}
+
+
+/*
+    Heading
+*/
+
+h1 {
+
+    color: #333;
+
+    margin-bottom: 20px;
+
+}
+
+
+/*
+    Question text
+*/
+
+#question {
+
+    margin-bottom: 20px;
+
+    color: #444;
+
+}
+
+
+/*
+    Answer buttons
+*/
+
+.option-btn {
+
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin: 10px 0;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    background: #eee;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+
+}
+
+
+/*
+    Button hover effect
+*/
+
+.option-btn:hover {
+
+    background: #667eea;
+
+    color: white;
+
+}
+
+
+/*
+    Next button
+*/
+
+#next-btn {
+
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #667eea;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+
+/*
+    Result message
+*/
+
+#result {
+
+    margin-top: 20px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+}
